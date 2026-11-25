@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  🌐 Web Developer | 🎯 Frontend | Angular & JS
+  🌐 Web Developer | 🎯 Fullstack | Angular & React & Node.JS
 </p>
 <hr></hr>
 
